@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+@theme {
+  --color-correct: #22c55e;
+  --color-correct-light: #bbf7d0;
+  --color-wrong: #ef4444;
+  --color-wrong-light: #fecaca;
+  --color-selected: #3b82f6;
+  --color-selected-light: #dbeafe;
+  --color-player1: #fbbf24;
+  --color-player1-light: #fef9c3;
+  --color-player2: #16a34a;
+  --color-player2-light: #bbf7d0;
+}
+
+@keyframes shake {
+  0%, 100% { transform: translateX(0); }
+  20% { transform: translateX(-4px); }
+  40% { transform: translateX(4px); }
+  60% { transform: translateX(-4px); }
+  80% { transform: translateX(4px); }
+}
+
+@keyframes pop {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.08); }
+  100% { transform: scale(1); }
+}
+
+.animate-shake {
+  animation: shake 0.4s ease-in-out;
+}
+
+.animate-pop {
+  animation: pop 0.3s ease-in-out;
+}

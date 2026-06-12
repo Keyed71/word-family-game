@@ -1,0 +1,5356 @@
+{
+  "metadata": {
+    "total_words": 2080,
+    "total_families": 296,
+    "high_confidence": 134,
+    "needs_review": 162
+  },
+  "high_confidence": {
+    "absolute": [
+      {
+        "word": "absolute",
+        "pos": [
+          "adj"
+        ],
+        "level": "B2",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "absolutely",
+        "pos": "adv",
+        "level": "B1",
+        "suffix": "ly"
+      }
+    ],
+    "accurate": [
+      {
+        "word": "accurate",
+        "pos": [
+          "adj"
+        ],
+        "level": "B2",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "accurately",
+        "pos": "adv",
+        "level": "B2",
+        "suffix": "ly"
+      }
+    ],
+    "achieve": [
+      {
+        "word": "achieve",
+        "pos": [
+          "v"
+        ],
+        "level": "A2",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "achievement",
+        "pos": "n",
+        "level": "B1",
+        "suffix": "ment"
+      }
+    ],
+    "actual": [
+      {
+        "word": "actual",
+        "pos": [
+          "adj"
+        ],
+        "level": "B2",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "actually",
+        "pos": "adv",
+        "level": "A2",
+        "suffix": "ly"
+      }
+    ],
+    "additional": [
+      {
+        "word": "additional",
+        "pos": [
+          "adj"
+        ],
+        "level": "B2",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "additionally",
+        "pos": "adv",
+        "level": "B2",
+        "suffix": "ly"
+      }
+    ],
+    "adequate": [
+      {
+        "word": "adequate",
+        "pos": [
+          "adj"
+        ],
+        "level": "B2",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "adequately",
+        "pos": "adv",
+        "level": "B2",
+        "suffix": "ly"
+      }
+    ],
+    "adjust": [
+      {
+        "word": "adjust",
+        "pos": [
+          "v"
+        ],
+        "level": "B2",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "adjustment",
+        "pos": "n",
+        "level": "C1",
+        "suffix": "ment"
+      }
+    ],
+    "advertise": [
+      {
+        "word": "advertise",
+        "pos": [
+          "v"
+        ],
+        "level": "A2",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "advertisement",
+        "pos": "n",
+        "level": "A2",
+        "suffix": "ment"
+      }
+    ],
+    "afford": [
+      {
+        "word": "afford",
+        "pos": [
+          "v"
+        ],
+        "level": "B1",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "affordable",
+        "pos": "adj",
+        "level": "B2",
+        "suffix": "able"
+      }
+    ],
+    "agree": [
+      {
+        "word": "agree",
+        "pos": [
+          "v"
+        ],
+        "level": "A1",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "agreement",
+        "pos": "n",
+        "level": "B1",
+        "suffix": "ment"
+      }
+    ],
+    "announce": [
+      {
+        "word": "announce",
+        "pos": [
+          "v"
+        ],
+        "level": "B1",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "announcement",
+        "pos": "n",
+        "level": "B1",
+        "suffix": "ment"
+      }
+    ],
+    "annual": [
+      {
+        "word": "annual",
+        "pos": [
+          "adj"
+        ],
+        "level": "B2",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "annually",
+        "pos": "adv",
+        "level": "B2",
+        "suffix": "ly"
+      }
+    ],
+    "apparent": [
+      {
+        "word": "apparent",
+        "pos": [
+          "adj"
+        ],
+        "level": "B2",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "apparently",
+        "pos": "adv",
+        "level": "B2",
+        "suffix": "ly"
+      }
+    ],
+    "appoint": [
+      {
+        "word": "appoint",
+        "pos": [
+          "v"
+        ],
+        "level": "C1",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "appointment",
+        "pos": "n",
+        "level": "B1",
+        "suffix": "ment"
+      }
+    ],
+    "appropriate": [
+      {
+        "word": "appropriate",
+        "pos": [
+          "adj"
+        ],
+        "level": "B2",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "appropriately",
+        "pos": "adv",
+        "level": "B2",
+        "suffix": "ly"
+      }
+    ],
+    "argue": [
+      {
+        "word": "argue",
+        "pos": [
+          "v"
+        ],
+        "level": "A2",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "argument",
+        "pos": "n",
+        "level": "A2",
+        "suffix": "ment"
+      }
+    ],
+    "arrange": [
+      {
+        "word": "arrange",
+        "pos": [
+          "v"
+        ],
+        "level": "A2",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "arrangement",
+        "pos": "n",
+        "level": "A2",
+        "suffix": "ment"
+      }
+    ],
+    "assess": [
+      {
+        "word": "assess",
+        "pos": [
+          "v"
+        ],
+        "level": "B2",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "assessment",
+        "pos": "n",
+        "level": "B2",
+        "suffix": "ment"
+      }
+    ],
+    "assign": [
+      {
+        "word": "assign",
+        "pos": [
+          "v"
+        ],
+        "level": "B2",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "assignment",
+        "pos": "n",
+        "level": "B1",
+        "suffix": "ment"
+      }
+    ],
+    "attach": [
+      {
+        "word": "attach",
+        "pos": [
+          "v"
+        ],
+        "level": "B1",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "attachment",
+        "pos": "n",
+        "level": "B2",
+        "suffix": "ment"
+      }
+    ],
+    "aware": [
+      {
+        "word": "aware",
+        "pos": [
+          "adj"
+        ],
+        "level": "B1",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "awareness",
+        "pos": "n",
+        "level": "B2",
+        "suffix": "ness"
+      }
+    ],
+    "broad": [
+      {
+        "word": "broad",
+        "pos": [
+          "adj"
+        ],
+        "level": "B2",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "broadly",
+        "pos": "adv",
+        "level": "B2",
+        "suffix": "ly"
+      }
+    ],
+    "broadcast": [
+      {
+        "word": "broadcast",
+        "pos": [
+          "n",
+          "v"
+        ],
+        "level": "B2",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "broadcaster",
+        "pos": "n",
+        "level": "B2",
+        "suffix": "er"
+      }
+    ],
+    "care": [
+      {
+        "word": "care",
+        "pos": [
+          "n",
+          "v"
+        ],
+        "level": "A2",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "careful",
+        "pos": "adj",
+        "level": "A2",
+        "suffix": "ful"
+      },
+      {
+        "word": "careless",
+        "pos": "adj",
+        "level": "B1",
+        "suffix": "less"
+      }
+    ],
+    "careful": [
+      {
+        "word": "careful",
+        "pos": [
+          "adj"
+        ],
+        "level": "A2",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "carefully",
+        "pos": "adv",
+        "level": "A2",
+        "suffix": "ly"
+      }
+    ],
+    "certain": [
+      {
+        "word": "certain",
+        "pos": [
+          "adj"
+        ],
+        "level": "A2",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "certainly",
+        "pos": "adv",
+        "level": "A2",
+        "suffix": "ly"
+      }
+    ],
+    "clear": [
+      {
+        "word": "clear",
+        "pos": [
+          "adj"
+        ],
+        "level": "A2",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "clearly",
+        "pos": "adv",
+        "level": "A2",
+        "suffix": "ly"
+      }
+    ],
+    "comfort": [
+      {
+        "word": "comfort",
+        "pos": [
+          "n",
+          "v"
+        ],
+        "level": "B2",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "comfortable",
+        "pos": "adj",
+        "level": "A2",
+        "suffix": "able"
+      }
+    ],
+    "commit": [
+      {
+        "word": "commit",
+        "pos": [
+          "v"
+        ],
+        "level": "B1",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "commitment",
+        "pos": "n",
+        "level": "B2",
+        "suffix": "ment"
+      }
+    ],
+    "common": [
+      {
+        "word": "common",
+        "pos": [
+          "n",
+          "adj"
+        ],
+        "level": "A1",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "commonly",
+        "pos": "adv",
+        "level": "B2",
+        "suffix": "ly"
+      }
+    ],
+    "complete": [
+      {
+        "word": "complete",
+        "pos": [
+          "v",
+          "adj"
+        ],
+        "level": "A1",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "completely",
+        "pos": "adv",
+        "level": "A2",
+        "suffix": "ly"
+      }
+    ],
+    "conscious": [
+      {
+        "word": "conscious",
+        "pos": [
+          "adj"
+        ],
+        "level": "B2",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "consciousness",
+        "pos": "n",
+        "level": "C1",
+        "suffix": "ness"
+      }
+    ],
+    "consider": [
+      {
+        "word": "consider",
+        "pos": [
+          "v"
+        ],
+        "level": "A2",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "considerable",
+        "pos": "adj",
+        "level": "B2",
+        "suffix": "able"
+      }
+    ],
+    "consistent": [
+      {
+        "word": "consistent",
+        "pos": [
+          "adj"
+        ],
+        "level": "B2",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "consistently",
+        "pos": "adv",
+        "level": "B2",
+        "suffix": "ly"
+      }
+    ],
+    "constant": [
+      {
+        "word": "constant",
+        "pos": [
+          "adj"
+        ],
+        "level": "B2",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "constantly",
+        "pos": "adv",
+        "level": "B2",
+        "suffix": "ly"
+      }
+    ],
+    "consume": [
+      {
+        "word": "consume",
+        "pos": [
+          "v"
+        ],
+        "level": "B1",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "consumer",
+        "pos": "n",
+        "level": "B1",
+        "suffix": "er"
+      }
+    ],
+    "contain": [
+      {
+        "word": "contain",
+        "pos": [
+          "v"
+        ],
+        "level": "A2",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "container",
+        "pos": "n",
+        "level": "B1",
+        "suffix": "er"
+      }
+    ],
+    "correct": [
+      {
+        "word": "correct",
+        "pos": [
+          "v",
+          "adj"
+        ],
+        "level": "A1",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "correctly",
+        "pos": "adv",
+        "level": "A2",
+        "suffix": "ly"
+      }
+    ],
+    "critical": [
+      {
+        "word": "critical",
+        "pos": [
+          "adj"
+        ],
+        "level": "B2",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "critically",
+        "pos": "adv",
+        "level": "B2",
+        "suffix": "ly"
+      }
+    ],
+    "current": [
+      {
+        "word": "current",
+        "pos": [
+          "adj"
+        ],
+        "level": "B1",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "currently",
+        "pos": "adv",
+        "level": "B1",
+        "suffix": "ly"
+      }
+    ],
+    "custom": [
+      {
+        "word": "custom",
+        "pos": [
+          "n"
+        ],
+        "level": "B1",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "customer",
+        "pos": "n",
+        "level": "A1",
+        "suffix": "er"
+      }
+    ],
+    "dark": [
+      {
+        "word": "dark",
+        "pos": [
+          "adj"
+        ],
+        "level": "A1",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "darkness",
+        "pos": "n",
+        "level": "B2",
+        "suffix": "ness"
+      }
+    ],
+    "deal": [
+      {
+        "word": "deal",
+        "pos": [
+          "v"
+        ],
+        "level": "A2",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "dealer",
+        "pos": "n",
+        "level": "B2",
+        "suffix": "er"
+      }
+    ],
+    "deep": [
+      {
+        "word": "deep",
+        "pos": [
+          "adj"
+        ],
+        "level": "A2",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "deeply",
+        "pos": "adv",
+        "level": "B2",
+        "suffix": "ly"
+      }
+    ],
+    "defend": [
+      {
+        "word": "defend",
+        "pos": [
+          "v"
+        ],
+        "level": "B2",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "defender",
+        "pos": "n",
+        "level": "B2",
+        "suffix": "er"
+      }
+    ],
+    "definite": [
+      {
+        "word": "definite",
+        "pos": [
+          "adj"
+        ],
+        "level": "B1",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "definitely",
+        "pos": "adv",
+        "level": "A2",
+        "suffix": "ly"
+      }
+    ],
+    "deliberate": [
+      {
+        "word": "deliberate",
+        "pos": [
+          "adj"
+        ],
+        "level": "B2",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "deliberately",
+        "pos": "adv",
+        "level": "B2",
+        "suffix": "ly"
+      }
+    ],
+    "design": [
+      {
+        "word": "design",
+        "pos": [
+          "n",
+          "v"
+        ],
+        "level": "A1",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "designer",
+        "pos": "n",
+        "level": "A2",
+        "suffix": "er"
+      }
+    ],
+    "desire": [
+      {
+        "word": "desire",
+        "pos": [
+          "n",
+          "v"
+        ],
+        "level": "B2",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "desirable",
+        "pos": "adj",
+        "level": "C1",
+        "suffix": "able"
+      }
+    ],
+    "desperate": [
+      {
+        "word": "desperate",
+        "pos": [
+          "adj"
+        ],
+        "level": "B2",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "desperately",
+        "pos": "adv",
+        "level": "B2",
+        "suffix": "ly"
+      }
+    ],
+    "develop": [
+      {
+        "word": "develop",
+        "pos": [
+          "v"
+        ],
+        "level": "A2",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "development",
+        "pos": "n",
+        "level": "B1",
+        "suffix": "ment"
+      }
+    ],
+    "different": [
+      {
+        "word": "different",
+        "pos": [
+          "adj"
+        ],
+        "level": "A1",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "differently",
+        "pos": "adv",
+        "level": "A2",
+        "suffix": "ly"
+      }
+    ],
+    "disagree": [
+      {
+        "word": "disagree",
+        "pos": [
+          "v"
+        ],
+        "level": "A2",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "disagreement",
+        "pos": "n",
+        "level": "B2",
+        "suffix": "ment"
+      }
+    ],
+    "disappoint": [
+      {
+        "word": "disappoint",
+        "pos": [
+          "v"
+        ],
+        "level": "B2",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "disappointment",
+        "pos": "n",
+        "level": "B2",
+        "suffix": "ment"
+      }
+    ],
+    "drive": [
+      {
+        "word": "drive",
+        "pos": [
+          "v"
+        ],
+        "level": "A1",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "driver",
+        "pos": "n",
+        "level": "A1",
+        "suffix": "er"
+      }
+    ],
+    "effective": [
+      {
+        "word": "effective",
+        "pos": [
+          "adj"
+        ],
+        "level": "B1",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "effectively",
+        "pos": "adv",
+        "level": "B1",
+        "suffix": "ly"
+      },
+      {
+        "word": "effectiveness",
+        "pos": "n",
+        "level": "C1",
+        "suffix": "ness"
+      }
+    ],
+    "efficient": [
+      {
+        "word": "efficient",
+        "pos": [
+          "adj"
+        ],
+        "level": "B2",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "efficiently",
+        "pos": "adv",
+        "level": "B2",
+        "suffix": "ly"
+      }
+    ],
+    "embarrass": [
+      {
+        "word": "embarrass",
+        "pos": [
+          "v"
+        ],
+        "level": "B1",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "embarrassment",
+        "pos": "n",
+        "level": "C1",
+        "suffix": "ment"
+      }
+    ],
+    "emotional": [
+      {
+        "word": "emotional",
+        "pos": [
+          "adj"
+        ],
+        "level": "B2",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "emotionally",
+        "pos": "adv",
+        "level": "B2",
+        "suffix": "ly"
+      }
+    ],
+    "employ": [
+      {
+        "word": "employ",
+        "pos": [
+          "v"
+        ],
+        "level": "A2",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "employer",
+        "pos": "n",
+        "level": "A2",
+        "suffix": "er"
+      },
+      {
+        "word": "employment",
+        "pos": "n",
+        "level": "B1",
+        "suffix": "ment"
+      }
+    ],
+    "encourage": [
+      {
+        "word": "encourage",
+        "pos": [
+          "v"
+        ],
+        "level": "B1",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "encouragement",
+        "pos": "n",
+        "level": "C1",
+        "suffix": "ment"
+      }
+    ],
+    "end": [
+      {
+        "word": "end",
+        "pos": [
+          "n",
+          "v"
+        ],
+        "level": "A1",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "endless",
+        "pos": "adj",
+        "level": "C1",
+        "suffix": "less"
+      }
+    ],
+    "endorse": [
+      {
+        "word": "endorse",
+        "pos": [
+          "v"
+        ],
+        "level": "C1",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "endorsement",
+        "pos": "n",
+        "level": "C1",
+        "suffix": "ment"
+      }
+    ],
+    "enforce": [
+      {
+        "word": "enforce",
+        "pos": [
+          "v"
+        ],
+        "level": "C1",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "enforcement",
+        "pos": "n",
+        "level": "C1",
+        "suffix": "ment"
+      }
+    ],
+    "engage": [
+      {
+        "word": "engage",
+        "pos": [
+          "v"
+        ],
+        "level": "B2",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "engagement",
+        "pos": "n",
+        "level": "C1",
+        "suffix": "ment"
+      }
+    ],
+    "engine": [
+      {
+        "word": "engine",
+        "pos": [
+          "n"
+        ],
+        "level": "A2",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "engineer",
+        "pos": "n",
+        "level": "A2",
+        "suffix": "er"
+      }
+    ],
+    "enjoy": [
+      {
+        "word": "enjoy",
+        "pos": [
+          "v"
+        ],
+        "level": "A1",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "enjoyable",
+        "pos": "adj",
+        "level": "B2",
+        "suffix": "able"
+      }
+    ],
+    "entertain": [
+      {
+        "word": "entertain",
+        "pos": [
+          "v"
+        ],
+        "level": "B1",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "entertainment",
+        "pos": "n",
+        "level": "B1",
+        "suffix": "ment"
+      }
+    ],
+    "entire": [
+      {
+        "word": "entire",
+        "pos": [
+          "adj"
+        ],
+        "level": "B2",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "entirely",
+        "pos": "adv",
+        "level": "B2",
+        "suffix": "ly"
+      }
+    ],
+    "equip": [
+      {
+        "word": "equip",
+        "pos": [
+          "v"
+        ],
+        "level": "B2",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "equipment",
+        "pos": "n",
+        "level": "A2",
+        "suffix": "ment"
+      }
+    ],
+    "essential": [
+      {
+        "word": "essential",
+        "pos": [
+          "adj"
+        ],
+        "level": "B1",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "essentially",
+        "pos": "adv",
+        "level": "B2",
+        "suffix": "ly"
+      }
+    ],
+    "establish": [
+      {
+        "word": "establish",
+        "pos": [
+          "v"
+        ],
+        "level": "B2",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "establishment",
+        "pos": "n",
+        "level": "C1",
+        "suffix": "ment"
+      }
+    ],
+    "exact": [
+      {
+        "word": "exact",
+        "pos": [
+          "adj"
+        ],
+        "level": "A2",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "exactly",
+        "pos": "adv",
+        "level": "A2",
+        "suffix": "ly"
+      }
+    ],
+    "exclusive": [
+      {
+        "word": "exclusive",
+        "pos": [
+          "adj"
+        ],
+        "level": "C1",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "exclusively",
+        "pos": "adv",
+        "level": "C1",
+        "suffix": "ly"
+      }
+    ],
+    "extensive": [
+      {
+        "word": "extensive",
+        "pos": [
+          "adj"
+        ],
+        "level": "B2",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "extensively",
+        "pos": "adv",
+        "level": "B2",
+        "suffix": "ly"
+      }
+    ],
+    "fair": [
+      {
+        "word": "fair",
+        "pos": [
+          "adj"
+        ],
+        "level": "A2",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "fairly",
+        "pos": "adv",
+        "level": "B1",
+        "suffix": "ly"
+      },
+      {
+        "word": "fairness",
+        "pos": "n",
+        "level": "C1",
+        "suffix": "ness"
+      }
+    ],
+    "farm": [
+      {
+        "word": "farm",
+        "pos": [
+          "n"
+        ],
+        "level": "A1",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "farmer",
+        "pos": "n",
+        "level": "A1",
+        "suffix": "er"
+      }
+    ],
+    "fashion": [
+      {
+        "word": "fashion",
+        "pos": [
+          "n"
+        ],
+        "level": "A2",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "fashionable",
+        "pos": "adj",
+        "level": "B1",
+        "suffix": "able"
+      }
+    ],
+    "favour": [
+      {
+        "word": "favour",
+        "pos": [
+          "n"
+        ],
+        "level": "B1",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "favourable",
+        "pos": "adj",
+        "level": "C1",
+        "suffix": "able"
+      }
+    ],
+    "final": [
+      {
+        "word": "final",
+        "pos": [
+          "adj"
+        ],
+        "level": "A1",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "finally",
+        "pos": "adv",
+        "level": "A2",
+        "suffix": "ly"
+      }
+    ],
+    "firm": [
+      {
+        "word": "firm",
+        "pos": [
+          "adj"
+        ],
+        "level": "B2",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "firmly",
+        "pos": "adv",
+        "level": "B2",
+        "suffix": "ly"
+      }
+    ],
+    "fit": [
+      {
+        "word": "fit",
+        "pos": [
+          "v",
+          "adj"
+        ],
+        "level": "A2",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "fitness",
+        "pos": "n",
+        "level": "B1",
+        "suffix": "ness"
+      }
+    ],
+    "foreign": [
+      {
+        "word": "foreign",
+        "pos": [
+          "adj"
+        ],
+        "level": "A2",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "foreigner",
+        "pos": "n",
+        "level": "C1",
+        "suffix": "er"
+      }
+    ],
+    "former": [
+      {
+        "word": "former",
+        "pos": [
+          "adj"
+        ],
+        "level": "B2",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "formerly",
+        "pos": "adv",
+        "level": "B2",
+        "suffix": "ly"
+      }
+    ],
+    "fortunate": [
+      {
+        "word": "fortunate",
+        "pos": [
+          "adj"
+        ],
+        "level": "B2",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "fortunately",
+        "pos": "adv",
+        "level": "A2",
+        "suffix": "ly"
+      }
+    ],
+    "found": [
+      {
+        "word": "found",
+        "pos": [
+          "v"
+        ],
+        "level": "B2",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "founder",
+        "pos": "n",
+        "level": "B2",
+        "suffix": "er"
+      }
+    ],
+    "frequent": [
+      {
+        "word": "frequent",
+        "pos": [
+          "adj"
+        ],
+        "level": "B2",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "frequently",
+        "pos": "adv",
+        "level": "B1",
+        "suffix": "ly"
+      }
+    ],
+    "fundamental": [
+      {
+        "word": "fundamental",
+        "pos": [
+          "adj"
+        ],
+        "level": "B2",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "fundamentally",
+        "pos": "adv",
+        "level": "B2",
+        "suffix": "ly"
+      }
+    ],
+    "general": [
+      {
+        "word": "general",
+        "pos": [
+          "adj"
+        ],
+        "level": "A2",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "generally",
+        "pos": "adv",
+        "level": "B1",
+        "suffix": "ly"
+      }
+    ],
+    "genuine": [
+      {
+        "word": "genuine",
+        "pos": [
+          "adj"
+        ],
+        "level": "B2",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "genuinely",
+        "pos": "adv",
+        "level": "B2",
+        "suffix": "ly"
+      }
+    ],
+    "good": [
+      {
+        "word": "good",
+        "pos": [
+          "adj"
+        ],
+        "level": "A1",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "goodness",
+        "pos": "n",
+        "level": "B2",
+        "suffix": "ness"
+      }
+    ],
+    "great": [
+      {
+        "word": "great",
+        "pos": [
+          "adj"
+        ],
+        "level": "A1",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "greatly",
+        "pos": "adv",
+        "level": "B2",
+        "suffix": "ly"
+      }
+    ],
+    "hard": [
+      {
+        "word": "hard",
+        "pos": [
+          "v",
+          "adj",
+          "adv"
+        ],
+        "level": "A1",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "hardly",
+        "pos": "adv",
+        "level": "B1",
+        "suffix": "ly"
+      }
+    ],
+    "harm": [
+      {
+        "word": "harm",
+        "pos": [
+          "n",
+          "v"
+        ],
+        "level": "B2",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "harmful",
+        "pos": "adj",
+        "level": "B2",
+        "suffix": "ful"
+      }
+    ],
+    "help": [
+      {
+        "word": "help",
+        "pos": [
+          "n",
+          "v"
+        ],
+        "level": "A1",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "helpful",
+        "pos": "adj",
+        "level": "A2",
+        "suffix": "ful"
+      }
+    ],
+    "home": [
+      {
+        "word": "home",
+        "pos": [
+          "n",
+          "v",
+          "adv"
+        ],
+        "level": "A1",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "homeless",
+        "pos": "adj",
+        "level": "B2",
+        "suffix": "less"
+      }
+    ],
+    "hope": [
+      {
+        "word": "hope",
+        "pos": [
+          "v"
+        ],
+        "level": "A1",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "hopeful",
+        "pos": "adj",
+        "level": "C1",
+        "suffix": "ful"
+      }
+    ],
+    "hopeful": [
+      {
+        "word": "hopeful",
+        "pos": [
+          "adj"
+        ],
+        "level": "C1",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "hopefully",
+        "pos": "adv",
+        "level": "B2",
+        "suffix": "ly"
+      }
+    ],
+    "ill": [
+      {
+        "word": "ill",
+        "pos": [
+          "adj"
+        ],
+        "level": "A2",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "illness",
+        "pos": "n",
+        "level": "A2",
+        "suffix": "ness"
+      }
+    ],
+    "immediate": [
+      {
+        "word": "immediate",
+        "pos": [
+          "adj"
+        ],
+        "level": "B1",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "immediately",
+        "pos": "adv",
+        "level": "A2",
+        "suffix": "ly"
+      }
+    ],
+    "imprison": [
+      {
+        "word": "imprison",
+        "pos": [
+          "v"
+        ],
+        "level": "C1",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "imprisonment",
+        "pos": "n",
+        "level": "C1",
+        "suffix": "ment"
+      }
+    ],
+    "improve": [
+      {
+        "word": "improve",
+        "pos": [
+          "v"
+        ],
+        "level": "A1",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "improvement",
+        "pos": "n",
+        "level": "B1",
+        "suffix": "ment"
+      }
+    ],
+    "initial": [
+      {
+        "word": "initial",
+        "pos": [
+          "adj"
+        ],
+        "level": "B2",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "initially",
+        "pos": "adv",
+        "level": "B2",
+        "suffix": "ly"
+      }
+    ],
+    "instant": [
+      {
+        "word": "instant",
+        "pos": [
+          "adj"
+        ],
+        "level": "B2",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "instantly",
+        "pos": "adv",
+        "level": "B2",
+        "suffix": "ly"
+      }
+    ],
+    "intervene": [
+      {
+        "word": "intervene",
+        "pos": [
+          "v"
+        ],
+        "level": "C1",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "intervention",
+        "pos": "n",
+        "level": "C1",
+        "suffix": "tion"
+      }
+    ],
+    "introduce": [
+      {
+        "word": "introduce",
+        "pos": [
+          "v"
+        ],
+        "level": "A1",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "introduction",
+        "pos": "n",
+        "level": "A2",
+        "suffix": "tion"
+      }
+    ],
+    "involve": [
+      {
+        "word": "involve",
+        "pos": [
+          "v"
+        ],
+        "level": "A2",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "involvement",
+        "pos": "n",
+        "level": "C1",
+        "suffix": "ment"
+      }
+    ],
+    "judge": [
+      {
+        "word": "judge",
+        "pos": [
+          "n",
+          "v"
+        ],
+        "level": "B1",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "judgement",
+        "pos": "n",
+        "level": "B2",
+        "suffix": "ment"
+      }
+    ],
+    "lad": [
+      {
+        "word": "lad",
+        "pos": [
+          "n"
+        ],
+        "level": "C1",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "ladder",
+        "pos": "n",
+        "level": "B2",
+        "suffix": "er"
+      }
+    ],
+    "large": [
+      {
+        "word": "large",
+        "pos": [
+          "adj"
+        ],
+        "level": "A1",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "largely",
+        "pos": "adv",
+        "level": "B2",
+        "suffix": "ly"
+      }
+    ],
+    "late": [
+      {
+        "word": "late",
+        "pos": [
+          "v",
+          "adj",
+          "adv"
+        ],
+        "level": "A1",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "lately",
+        "pos": "adv",
+        "level": "B2",
+        "suffix": "ly"
+      }
+    ],
+    "lay": [
+      {
+        "word": "lay",
+        "pos": [
+          "v"
+        ],
+        "level": "B1",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "layer",
+        "pos": "n",
+        "level": "B1",
+        "suffix": "er"
+      }
+    ],
+    "lead": [
+      {
+        "word": "lead",
+        "pos": [
+          "v"
+        ],
+        "level": "A2",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "leader",
+        "pos": "n",
+        "level": "A2",
+        "suffix": "er"
+      }
+    ],
+    "let": [
+      {
+        "word": "let",
+        "pos": [
+          "v"
+        ],
+        "level": "A1",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "letter",
+        "pos": "n",
+        "level": "A1",
+        "suffix": "er"
+      }
+    ],
+    "listen": [
+      {
+        "word": "listen",
+        "pos": [
+          "v"
+        ],
+        "level": "A1",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "listener",
+        "pos": "n",
+        "level": "A2",
+        "suffix": "er"
+      }
+    ],
+    "live": [
+      {
+        "word": "live",
+        "pos": [
+          "v",
+          "adj",
+          "adv"
+        ],
+        "level": "B1",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "liver",
+        "pos": "n",
+        "level": "C1",
+        "suffix": "er"
+      }
+    ],
+    "loud": [
+      {
+        "word": "loud",
+        "pos": [
+          "v",
+          "adj",
+          "adv"
+        ],
+        "level": "A2",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "loudly",
+        "pos": "adv",
+        "level": "A2",
+        "suffix": "ly"
+      }
+    ],
+    "main": [
+      {
+        "word": "main",
+        "pos": [
+          "adj"
+        ],
+        "level": "A1",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "mainly",
+        "pos": "adv",
+        "level": "B1",
+        "suffix": "ly"
+      }
+    ],
+    "manage": [
+      {
+        "word": "manage",
+        "pos": [
+          "v"
+        ],
+        "level": "A2",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "management",
+        "pos": "n",
+        "level": "B1",
+        "suffix": "ment"
+      },
+      {
+        "word": "manager",
+        "pos": "n",
+        "level": "A2",
+        "suffix": "er"
+      }
+    ],
+    "man": [
+      {
+        "word": "man",
+        "pos": [
+          "n"
+        ],
+        "level": "A1",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "manner",
+        "pos": "n",
+        "level": "A2",
+        "suffix": "er"
+      }
+    ],
+    "mark": [
+      {
+        "word": "mark",
+        "pos": [
+          "n",
+          "v"
+        ],
+        "level": "A2",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "marker",
+        "pos": "n",
+        "level": "B2",
+        "suffix": "er"
+      }
+    ],
+    "meaning": [
+      {
+        "word": "meaning",
+        "pos": [
+          "n"
+        ],
+        "level": "A1",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "meaningful",
+        "pos": "adj",
+        "level": "C1",
+        "suffix": "ful"
+      }
+    ],
+    "measure": [
+      {
+        "word": "measure",
+        "pos": [
+          "n",
+          "v"
+        ],
+        "level": "B1",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "measurement",
+        "pos": "n",
+        "level": "B2",
+        "suffix": "ment"
+      }
+    ],
+    "memory": [
+      {
+        "word": "memory",
+        "pos": [
+          "n"
+        ],
+        "level": "A2",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "memorable",
+        "pos": "adj",
+        "level": "B2",
+        "suffix": "able"
+      }
+    ],
+    "merge": [
+      {
+        "word": "merge",
+        "pos": [
+          "v"
+        ],
+        "level": "C1",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "merger",
+        "pos": "n",
+        "level": "C1",
+        "suffix": "er"
+      }
+    ],
+    "mine": [
+      {
+        "word": "mine",
+        "pos": [
+          "n"
+        ],
+        "level": "B1",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "miner",
+        "pos": "n",
+        "level": "B2",
+        "suffix": "er"
+      }
+    ],
+    "misery": [
+      {
+        "word": "misery",
+        "pos": [
+          "n"
+        ],
+        "level": "C1",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "miserable",
+        "pos": "adj",
+        "level": "B2",
+        "suffix": "able"
+      }
+    ],
+    "move": [
+      {
+        "word": "move",
+        "pos": [
+          "v"
+        ],
+        "level": "A1",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "movement",
+        "pos": "n",
+        "level": "A2",
+        "suffix": "ment"
+      }
+    ],
+    "name": [
+      {
+        "word": "name",
+        "pos": [
+          "n",
+          "v"
+        ],
+        "level": "A1",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "namely",
+        "pos": "adv",
+        "level": "C1",
+        "suffix": "ly"
+      }
+    ],
+    "natural": [
+      {
+        "word": "natural",
+        "pos": [
+          "adj"
+        ],
+        "level": "A1",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "naturally",
+        "pos": "adv",
+        "level": "B1",
+        "suffix": "ly"
+      }
+    ],
+    "near": [
+      {
+        "word": "near",
+        "pos": [
+          "v",
+          "adj",
+          "adv"
+        ],
+        "level": "A1",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "nearly",
+        "pos": "adv",
+        "level": "A2",
+        "suffix": "ly"
+      }
+    ],
+    "new": [
+      {
+        "word": "new",
+        "pos": [
+          "adj"
+        ],
+        "level": "A1",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "newly",
+        "pos": "adv",
+        "level": "B2",
+        "suffix": "ly"
+      }
+    ],
+    "normal": [
+      {
+        "word": "normal",
+        "pos": [
+          "adj"
+        ],
+        "level": "A2",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "normally",
+        "pos": "adv",
+        "level": "A2",
+        "suffix": "ly"
+      }
+    ]
+  },
+  "needs_review": {
+    "accept": [
+      {
+        "word": "accept",
+        "pos": [
+          "v"
+        ],
+        "level": "A2",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "acceptable",
+        "pos": "adj",
+        "level": "B2",
+        "suffix": "able"
+      },
+      {
+        "word": "acceptance",
+        "pos": "n",
+        "level": "C1",
+        "suffix": "ance"
+      }
+    ],
+    "access": [
+      {
+        "word": "access",
+        "pos": [
+          "n",
+          "v"
+        ],
+        "level": "B1",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "accessible",
+        "pos": "adj",
+        "level": "C1",
+        "suffix": "ible"
+      }
+    ],
+    "account": [
+      {
+        "word": "account",
+        "pos": [
+          "n"
+        ],
+        "level": "B1",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "accountable",
+        "pos": "adj",
+        "level": "C1",
+        "suffix": "able"
+      },
+      {
+        "word": "accountant",
+        "pos": "n",
+        "level": "B2",
+        "suffix": "ant"
+      }
+    ],
+    "act": [
+      {
+        "word": "act",
+        "pos": [
+          "v"
+        ],
+        "level": "A2",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "active",
+        "pos": "adj",
+        "level": "A2",
+        "suffix": "ive"
+      }
+    ],
+    "active": [
+      {
+        "word": "active",
+        "pos": [
+          "adj"
+        ],
+        "level": "A2",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "activity",
+        "pos": "n",
+        "level": "A1",
+        "suffix": "ity"
+      },
+      {
+        "word": "activist",
+        "pos": "n",
+        "level": "C1",
+        "suffix": "ist"
+      },
+      {
+        "word": "activate",
+        "pos": "v",
+        "level": "B2",
+        "suffix": "ate"
+      }
+    ],
+    "addition": [
+      {
+        "word": "addition",
+        "pos": [
+          "n"
+        ],
+        "level": "B1",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "additional",
+        "pos": "adj",
+        "level": "B2",
+        "suffix": "al"
+      }
+    ],
+    "agriculture": [
+      {
+        "word": "agriculture",
+        "pos": [
+          "n"
+        ],
+        "level": "B2",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "agricultural",
+        "pos": "adj",
+        "level": "C1",
+        "suffix": "al"
+      }
+    ],
+    "alcohol": [
+      {
+        "word": "alcohol",
+        "pos": [
+          "n"
+        ],
+        "level": "B1",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "alcoholic",
+        "pos": "adj",
+        "level": "B1",
+        "suffix": "ic"
+      }
+    ],
+    "allow": [
+      {
+        "word": "allow",
+        "pos": [
+          "v"
+        ],
+        "level": "A2",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "allowance",
+        "pos": "n",
+        "level": "C1",
+        "suffix": "ance"
+      }
+    ],
+    "apology": [
+      {
+        "word": "apology",
+        "pos": [
+          "n"
+        ],
+        "level": "B2",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "apologize",
+        "pos": "v",
+        "level": "B1",
+        "suffix": "ize"
+      }
+    ],
+    "appear": [
+      {
+        "word": "appear",
+        "pos": [
+          "v"
+        ],
+        "level": "A2",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "appearance",
+        "pos": "n",
+        "level": "A2",
+        "suffix": "ance"
+      }
+    ],
+    "approve": [
+      {
+        "word": "approve",
+        "pos": [
+          "v"
+        ],
+        "level": "B2",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "approval",
+        "pos": "n",
+        "level": "B2",
+        "suffix": "al"
+      }
+    ],
+    "architecture": [
+      {
+        "word": "architecture",
+        "pos": [
+          "n"
+        ],
+        "level": "A2",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "architectural",
+        "pos": "adj",
+        "level": "C1",
+        "suffix": "al"
+      }
+    ],
+    "arrive": [
+      {
+        "word": "arrive",
+        "pos": [
+          "v"
+        ],
+        "level": "A1",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "arrival",
+        "pos": "n",
+        "level": "B1",
+        "suffix": "al"
+      }
+    ],
+    "art": [
+      {
+        "word": "art",
+        "pos": [
+          "n"
+        ],
+        "level": "A1",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "artist",
+        "pos": "n",
+        "level": "A1",
+        "suffix": "ist"
+      }
+    ],
+    "artist": [
+      {
+        "word": "artist",
+        "pos": [
+          "n"
+        ],
+        "level": "A1",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "artistic",
+        "pos": "adj",
+        "level": "B2",
+        "suffix": "ic"
+      }
+    ],
+    "assist": [
+      {
+        "word": "assist",
+        "pos": [
+          "v"
+        ],
+        "level": "B1",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "assistance",
+        "pos": "n",
+        "level": "B2",
+        "suffix": "ance"
+      },
+      {
+        "word": "assistant",
+        "pos": "n",
+        "level": "A2",
+        "suffix": "ant"
+      }
+    ],
+    "assure": [
+      {
+        "word": "assure",
+        "pos": [
+          "v"
+        ],
+        "level": "B2",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "assurance",
+        "pos": "n",
+        "level": "C1",
+        "suffix": "ance"
+      }
+    ],
+    "attend": [
+      {
+        "word": "attend",
+        "pos": [
+          "v"
+        ],
+        "level": "A2",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "attendance",
+        "pos": "n",
+        "level": "C1",
+        "suffix": "ance"
+      }
+    ],
+    "attract": [
+      {
+        "word": "attract",
+        "pos": [
+          "v"
+        ],
+        "level": "B1",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "attractive",
+        "pos": "adj",
+        "level": "A2",
+        "suffix": "ive"
+      }
+    ],
+    "base": [
+      {
+        "word": "base",
+        "pos": [
+          "n",
+          "v"
+        ],
+        "level": "B1",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "basic",
+        "pos": "adj",
+        "level": "B1",
+        "suffix": "ic"
+      }
+    ],
+    "centre": [
+      {
+        "word": "centre",
+        "pos": [
+          "n"
+        ],
+        "level": "A1",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "central",
+        "pos": "adj",
+        "level": "B1",
+        "suffix": "al"
+      }
+    ],
+    "champion": [
+      {
+        "word": "champion",
+        "pos": [
+          "n"
+        ],
+        "level": "B1",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "championship",
+        "pos": "n",
+        "level": "B2",
+        "suffix": "ship"
+      }
+    ],
+    "character": [
+      {
+        "word": "character",
+        "pos": [
+          "n"
+        ],
+        "level": "A2",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "characterize",
+        "pos": "v",
+        "level": "C1",
+        "suffix": "ize"
+      }
+    ],
+    "class": [
+      {
+        "word": "class",
+        "pos": [
+          "n"
+        ],
+        "level": "A1",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "classic",
+        "pos": "adj",
+        "level": "B2",
+        "suffix": "ic"
+      },
+      {
+        "word": "classical",
+        "pos": "adj",
+        "level": "A2",
+        "suffix": "ical"
+      },
+      {
+        "word": "classify",
+        "pos": "v",
+        "level": "B2",
+        "suffix": "ify"
+      }
+    ],
+    "collect": [
+      {
+        "word": "collect",
+        "pos": [
+          "v"
+        ],
+        "level": "A2",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "collector",
+        "pos": "n",
+        "level": "B2",
+        "suffix": "or"
+      }
+    ],
+    "commerce": [
+      {
+        "word": "commerce",
+        "pos": [
+          "n"
+        ],
+        "level": "C1",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "commercial",
+        "pos": "adj",
+        "level": "B1",
+        "suffix": "ial"
+      }
+    ],
+    "compare": [
+      {
+        "word": "compare",
+        "pos": [
+          "v"
+        ],
+        "level": "A1",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "comparable",
+        "pos": "adj",
+        "level": "C1",
+        "suffix": "able"
+      },
+      {
+        "word": "comparative",
+        "pos": "adj",
+        "level": "B2",
+        "suffix": "ative"
+      }
+    ],
+    "complex": [
+      {
+        "word": "complex",
+        "pos": [
+          "adj"
+        ],
+        "level": "B1",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "complexity",
+        "pos": "n",
+        "level": "C1",
+        "suffix": "ity"
+      }
+    ],
+    "conserve": [
+      {
+        "word": "conserve",
+        "pos": [
+          "v"
+        ],
+        "level": "C1",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "conservative",
+        "pos": "adj",
+        "level": "B2",
+        "suffix": "ative"
+      }
+    ],
+    "consist": [
+      {
+        "word": "consist",
+        "pos": [
+          "v"
+        ],
+        "level": "B1",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "consistent",
+        "pos": "adj",
+        "level": "B2",
+        "suffix": "ent"
+      }
+    ],
+    "continue": [
+      {
+        "word": "continue",
+        "pos": [
+          "v"
+        ],
+        "level": "A2",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "continuous",
+        "pos": "adj",
+        "level": "B1",
+        "suffix": "ous"
+      }
+    ],
+    "contract": [
+      {
+        "word": "contract",
+        "pos": [
+          "n",
+          "v"
+        ],
+        "level": "B2",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "contractor",
+        "pos": "n",
+        "level": "C1",
+        "suffix": "or"
+      }
+    ],
+    "contribute": [
+      {
+        "word": "contribute",
+        "pos": [
+          "v"
+        ],
+        "level": "B2",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "contributor",
+        "pos": "n",
+        "level": "C1",
+        "suffix": "or"
+      }
+    ],
+    "convention": [
+      {
+        "word": "convention",
+        "pos": [
+          "n"
+        ],
+        "level": "B2",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "conventional",
+        "pos": "adj",
+        "level": "B2",
+        "suffix": "al"
+      }
+    ],
+    "cooperate": [
+      {
+        "word": "cooperate",
+        "pos": [
+          "v"
+        ],
+        "level": "C1",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "cooperative",
+        "pos": "adj",
+        "level": "C1",
+        "suffix": "ive"
+      }
+    ],
+    "coordinate": [
+      {
+        "word": "coordinate",
+        "pos": [
+          "v"
+        ],
+        "level": "C1",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "coordinator",
+        "pos": "n",
+        "level": "C1",
+        "suffix": "or"
+      }
+    ],
+    "correspond": [
+      {
+        "word": "correspond",
+        "pos": [
+          "v"
+        ],
+        "level": "C1",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "correspondence",
+        "pos": "n",
+        "level": "C1",
+        "suffix": "ence"
+      },
+      {
+        "word": "correspondent",
+        "pos": "n",
+        "level": "C1",
+        "suffix": "ent"
+      }
+    ],
+    "council": [
+      {
+        "word": "council",
+        "pos": [
+          "n"
+        ],
+        "level": "B2",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "councillor",
+        "pos": "n",
+        "level": "C1",
+        "suffix": "or"
+      }
+    ],
+    "cover": [
+      {
+        "word": "cover",
+        "pos": [
+          "v"
+        ],
+        "level": "A2",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "coverage",
+        "pos": "n",
+        "level": "B2",
+        "suffix": "age"
+      }
+    ],
+    "create": [
+      {
+        "word": "create",
+        "pos": [
+          "v"
+        ],
+        "level": "A1",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "creative",
+        "pos": "adj",
+        "level": "A2",
+        "suffix": "ive"
+      },
+      {
+        "word": "creator",
+        "pos": "n",
+        "level": "C1",
+        "suffix": "or"
+      }
+    ],
+    "creative": [
+      {
+        "word": "creative",
+        "pos": [
+          "adj"
+        ],
+        "level": "A2",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "creativity",
+        "pos": "n",
+        "level": "B2",
+        "suffix": "ity"
+      }
+    ],
+    "critic": [
+      {
+        "word": "critic",
+        "pos": [
+          "n"
+        ],
+        "level": "B2",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "critical",
+        "pos": "adj",
+        "level": "B2",
+        "suffix": "al"
+      },
+      {
+        "word": "criticism",
+        "pos": "n",
+        "level": "B2",
+        "suffix": "ism"
+      },
+      {
+        "word": "criticize",
+        "pos": "v",
+        "level": "B2",
+        "suffix": "ize"
+      }
+    ],
+    "culture": [
+      {
+        "word": "culture",
+        "pos": [
+          "n"
+        ],
+        "level": "A1",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "cultural",
+        "pos": "adj",
+        "level": "B1",
+        "suffix": "al"
+      }
+    ],
+    "danger": [
+      {
+        "word": "danger",
+        "pos": [
+          "n"
+        ],
+        "level": "A2",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "dangerous",
+        "pos": "adj",
+        "level": "A1",
+        "suffix": "ous"
+      }
+    ],
+    "depend": [
+      {
+        "word": "depend",
+        "pos": [
+          "v"
+        ],
+        "level": "A2",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "dependence",
+        "pos": "n",
+        "level": "C1",
+        "suffix": "ence"
+      },
+      {
+        "word": "dependent",
+        "pos": "adj",
+        "level": "B2",
+        "suffix": "ent"
+      }
+    ],
+    "differ": [
+      {
+        "word": "differ",
+        "pos": [
+          "v"
+        ],
+        "level": "B2",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "difference",
+        "pos": "n",
+        "level": "A1",
+        "suffix": "ence"
+      },
+      {
+        "word": "different",
+        "pos": "adj",
+        "level": "A1",
+        "suffix": "ent"
+      }
+    ],
+    "direct": [
+      {
+        "word": "direct",
+        "pos": [
+          "adj"
+        ],
+        "level": "A2",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "directly",
+        "pos": "adv",
+        "level": "B1",
+        "suffix": "ly"
+      },
+      {
+        "word": "director",
+        "pos": "n",
+        "level": "A2",
+        "suffix": "or"
+      }
+    ],
+    "dismiss": [
+      {
+        "word": "dismiss",
+        "pos": [
+          "v"
+        ],
+        "level": "B2",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "dismissal",
+        "pos": "n",
+        "level": "C1",
+        "suffix": "al"
+      }
+    ],
+    "distinct": [
+      {
+        "word": "distinct",
+        "pos": [
+          "adj"
+        ],
+        "level": "B2",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "distinctive",
+        "pos": "adj",
+        "level": "C1",
+        "suffix": "ive"
+      }
+    ],
+    "diverse": [
+      {
+        "word": "diverse",
+        "pos": [
+          "adj"
+        ],
+        "level": "B2",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "diversity",
+        "pos": "n",
+        "level": "B2",
+        "suffix": "ity"
+      }
+    ],
+    "economy": [
+      {
+        "word": "economy",
+        "pos": [
+          "n"
+        ],
+        "level": "B1",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "economic",
+        "pos": "adj",
+        "level": "B1",
+        "suffix": "ic"
+      },
+      {
+        "word": "economist",
+        "pos": "n",
+        "level": "B2",
+        "suffix": "ist"
+      }
+    ],
+    "edit": [
+      {
+        "word": "edit",
+        "pos": [
+          "v"
+        ],
+        "level": "B2",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "editor",
+        "pos": "n",
+        "level": "B1",
+        "suffix": "or"
+      }
+    ],
+    "editor": [
+      {
+        "word": "editor",
+        "pos": [
+          "n"
+        ],
+        "level": "B1",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "editorial",
+        "pos": "adj",
+        "level": "B2",
+        "suffix": "ial"
+      }
+    ],
+    "education": [
+      {
+        "word": "education",
+        "pos": [
+          "n"
+        ],
+        "level": "A2",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "educational",
+        "pos": "adj",
+        "level": "B1",
+        "suffix": "al"
+      }
+    ],
+    "educate": [
+      {
+        "word": "educate",
+        "pos": [
+          "v"
+        ],
+        "level": "B1",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "educator",
+        "pos": "n",
+        "level": "C1",
+        "suffix": "or"
+      }
+    ],
+    "effect": [
+      {
+        "word": "effect",
+        "pos": [
+          "n"
+        ],
+        "level": "A2",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "effective",
+        "pos": "adj",
+        "level": "B1",
+        "suffix": "ive"
+      }
+    ],
+    "electric": [
+      {
+        "word": "electric",
+        "pos": [
+          "adj"
+        ],
+        "level": "A2",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "electrical",
+        "pos": "adj",
+        "level": "A2",
+        "suffix": "al"
+      },
+      {
+        "word": "electricity",
+        "pos": "n",
+        "level": "A2",
+        "suffix": "ity"
+      }
+    ],
+    "element": [
+      {
+        "word": "element",
+        "pos": [
+          "n"
+        ],
+        "level": "B1",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "elementary",
+        "pos": "adj",
+        "level": "B2",
+        "suffix": "ary"
+      }
+    ],
+    "emerge": [
+      {
+        "word": "emerge",
+        "pos": [
+          "v"
+        ],
+        "level": "B2",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "emergence",
+        "pos": "n",
+        "level": "C1",
+        "suffix": "ence"
+      }
+    ],
+    "emotion": [
+      {
+        "word": "emotion",
+        "pos": [
+          "n"
+        ],
+        "level": "B1",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "emotional",
+        "pos": "adj",
+        "level": "B2",
+        "suffix": "al"
+      }
+    ],
+    "empire": [
+      {
+        "word": "empire",
+        "pos": [
+          "n"
+        ],
+        "level": "B2",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "empirical",
+        "pos": "adj",
+        "level": "C1",
+        "suffix": "ical"
+      }
+    ],
+    "enthusiast": [
+      {
+        "word": "enthusiast",
+        "pos": [
+          "n"
+        ],
+        "level": "C1",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "enthusiastic",
+        "pos": "adj",
+        "level": "B2",
+        "suffix": "ic"
+      }
+    ],
+    "entry": [
+      {
+        "word": "entry",
+        "pos": [
+          "n"
+        ],
+        "level": "B1",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "entrance",
+        "pos": "n",
+        "level": "B1",
+        "suffix": "ance"
+      }
+    ],
+    "environment": [
+      {
+        "word": "environment",
+        "pos": [
+          "n"
+        ],
+        "level": "A2",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "environmental",
+        "pos": "adj",
+        "level": "B1",
+        "suffix": "al"
+      }
+    ],
+    "equal": [
+      {
+        "word": "equal",
+        "pos": [
+          "v",
+          "adj"
+        ],
+        "level": "B1",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "equally",
+        "pos": "adv",
+        "level": "B1",
+        "suffix": "ly"
+      },
+      {
+        "word": "equality",
+        "pos": "n",
+        "level": "C1",
+        "suffix": "ity"
+      }
+    ],
+    "ethic": [
+      {
+        "word": "ethic",
+        "pos": [
+          "n"
+        ],
+        "level": "B2",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "ethical",
+        "pos": "adj",
+        "level": "B2",
+        "suffix": "al"
+      }
+    ],
+    "evolution": [
+      {
+        "word": "evolution",
+        "pos": [
+          "n"
+        ],
+        "level": "B2",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "evolutionary",
+        "pos": "adj",
+        "level": "C1",
+        "suffix": "ary"
+      }
+    ],
+    "exception": [
+      {
+        "word": "exception",
+        "pos": [
+          "n"
+        ],
+        "level": "B2",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "exceptional",
+        "pos": "adj",
+        "level": "C1",
+        "suffix": "al"
+      }
+    ],
+    "excess": [
+      {
+        "word": "excess",
+        "pos": [
+          "n",
+          "adj"
+        ],
+        "level": "C1",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "excessive",
+        "pos": "adj",
+        "level": "B2",
+        "suffix": "ive"
+      }
+    ],
+    "execute": [
+      {
+        "word": "execute",
+        "pos": [
+          "v"
+        ],
+        "level": "C1",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "executive",
+        "pos": "adj",
+        "level": "B2",
+        "suffix": "ive"
+      }
+    ],
+    "exist": [
+      {
+        "word": "exist",
+        "pos": [
+          "v"
+        ],
+        "level": "A2",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "existence",
+        "pos": "n",
+        "level": "B2",
+        "suffix": "ence"
+      }
+    ],
+    "expense": [
+      {
+        "word": "expense",
+        "pos": [
+          "n"
+        ],
+        "level": "B2",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "expensive",
+        "pos": "adj",
+        "level": "A1",
+        "suffix": "ive"
+      }
+    ],
+    "experiment": [
+      {
+        "word": "experiment",
+        "pos": [
+          "n"
+        ],
+        "level": "A2",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "experimental",
+        "pos": "adj",
+        "level": "C1",
+        "suffix": "al"
+      }
+    ],
+    "extreme": [
+      {
+        "word": "extreme",
+        "pos": [
+          "adj"
+        ],
+        "level": "A2",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "extremely",
+        "pos": "adv",
+        "level": "A2",
+        "suffix": "ly"
+      },
+      {
+        "word": "extremist",
+        "pos": "n",
+        "level": "C1",
+        "suffix": "ist"
+      }
+    ],
+    "facility": [
+      {
+        "word": "facility",
+        "pos": [
+          "n"
+        ],
+        "level": "B2",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "facilitate",
+        "pos": "v",
+        "level": "C1",
+        "suffix": "ate"
+      }
+    ],
+    "fact": [
+      {
+        "word": "fact",
+        "pos": [
+          "n"
+        ],
+        "level": "A1",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "factor",
+        "pos": "n",
+        "level": "A2",
+        "suffix": "or"
+      }
+    ],
+    "fame": [
+      {
+        "word": "fame",
+        "pos": [
+          "n"
+        ],
+        "level": "B2",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "famous",
+        "pos": "adj",
+        "level": "A1",
+        "suffix": "ous"
+      }
+    ],
+    "fast": [
+      {
+        "word": "fast",
+        "pos": [
+          "v",
+          "adj",
+          "adv"
+        ],
+        "level": "A1",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "fasten",
+        "pos": "v",
+        "level": "B1",
+        "suffix": "en"
+      }
+    ],
+    "fate": [
+      {
+        "word": "fate",
+        "pos": [
+          "n"
+        ],
+        "level": "C1",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "fatal",
+        "pos": "adj",
+        "level": "C1",
+        "suffix": "al"
+      }
+    ],
+    "fine": [
+      {
+        "word": "fine",
+        "pos": [
+          "n"
+        ],
+        "level": "C1",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "final",
+        "pos": "adj",
+        "level": "A1",
+        "suffix": "al"
+      },
+      {
+        "word": "finance",
+        "pos": "n",
+        "level": "B2",
+        "suffix": "ance"
+      }
+    ],
+    "finance": [
+      {
+        "word": "finance",
+        "pos": [
+          "n",
+          "v"
+        ],
+        "level": "B2",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "financial",
+        "pos": "adj",
+        "level": "B1",
+        "suffix": "ial"
+      }
+    ],
+    "foot": [
+      {
+        "word": "foot",
+        "pos": [
+          "n"
+        ],
+        "level": "A1",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "footage",
+        "pos": "n",
+        "level": "C1",
+        "suffix": "age"
+      }
+    ],
+    "form": [
+      {
+        "word": "form",
+        "pos": [
+          "n",
+          "v"
+        ],
+        "level": "A1",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "formal",
+        "pos": "adj",
+        "level": "A2",
+        "suffix": "al"
+      }
+    ],
+    "free": [
+      {
+        "word": "free",
+        "pos": [
+          "adj"
+        ],
+        "level": "A1",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "freedom",
+        "pos": "n",
+        "level": "B2",
+        "suffix": "dom"
+      },
+      {
+        "word": "freely",
+        "pos": "adv",
+        "level": "B2",
+        "suffix": "ly"
+      }
+    ],
+    "friend": [
+      {
+        "word": "friend",
+        "pos": [
+          "n"
+        ],
+        "level": "A1",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "friendship",
+        "pos": "n",
+        "level": "B1",
+        "suffix": "ship"
+      }
+    ],
+    "function": [
+      {
+        "word": "function",
+        "pos": [
+          "n"
+        ],
+        "level": "B1",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "functional",
+        "pos": "adj",
+        "level": "C1",
+        "suffix": "al"
+      }
+    ],
+    "fur": [
+      {
+        "word": "fur",
+        "pos": [
+          "n"
+        ],
+        "level": "B1",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "furious",
+        "pos": "adj",
+        "level": "B2",
+        "suffix": "ious"
+      }
+    ],
+    "globe": [
+      {
+        "word": "globe",
+        "pos": [
+          "n"
+        ],
+        "level": "B2",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "global",
+        "pos": "adj",
+        "level": "B1",
+        "suffix": "al"
+      }
+    ],
+    "glory": [
+      {
+        "word": "glory",
+        "pos": [
+          "n"
+        ],
+        "level": "C1",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "glorious",
+        "pos": "adj",
+        "level": "C1",
+        "suffix": "ious"
+      }
+    ],
+    "govern": [
+      {
+        "word": "govern",
+        "pos": [
+          "v"
+        ],
+        "level": "B2",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "governance",
+        "pos": "n",
+        "level": "C1",
+        "suffix": "ance"
+      },
+      {
+        "word": "government",
+        "pos": "n",
+        "level": "A2",
+        "suffix": "ment"
+      },
+      {
+        "word": "governor",
+        "pos": "n",
+        "level": "B2",
+        "suffix": "or"
+      }
+    ],
+    "grave": [
+      {
+        "word": "grave",
+        "pos": [
+          "adj"
+        ],
+        "level": "C1",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "gravity",
+        "pos": "n",
+        "level": "C1",
+        "suffix": "ity"
+      }
+    ],
+    "guide": [
+      {
+        "word": "guide",
+        "pos": [
+          "n",
+          "v"
+        ],
+        "level": "A2",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "guidance",
+        "pos": "n",
+        "level": "C1",
+        "suffix": "ance"
+      }
+    ],
+    "happy": [
+      {
+        "word": "happy",
+        "pos": [
+          "adj"
+        ],
+        "level": "A1",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "happen",
+        "pos": "v",
+        "level": "A1",
+        "suffix": "en"
+      }
+    ],
+    "height": [
+      {
+        "word": "height",
+        "pos": [
+          "n"
+        ],
+        "level": "A2",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "heighten",
+        "pos": "v",
+        "level": "C1",
+        "suffix": "en"
+      }
+    ],
+    "high": [
+      {
+        "word": "high",
+        "pos": [
+          "adj"
+        ],
+        "level": "A1",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "highly",
+        "pos": "adv",
+        "level": "B1",
+        "suffix": "ly"
+      },
+      {
+        "word": "height",
+        "pos": "n",
+        "level": "A2",
+        "suffix": "irregular",
+        "manual": true
+      },
+      {
+        "word": "heighten",
+        "pos": "v",
+        "level": "C1",
+        "suffix": "irregular",
+        "manual": true
+      }
+    ],
+    "history": [
+      {
+        "word": "history",
+        "pos": [
+          "n"
+        ],
+        "level": "A1",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "historic",
+        "pos": "adj",
+        "level": "B1",
+        "suffix": "ic"
+      },
+      {
+        "word": "historical",
+        "pos": "adj",
+        "level": "B1",
+        "suffix": "ical"
+      },
+      {
+        "word": "historian",
+        "pos": "n",
+        "level": "B2",
+        "suffix": "ian"
+      }
+    ],
+    "host": [
+      {
+        "word": "host",
+        "pos": [
+          "n"
+        ],
+        "level": "B1",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "hostage",
+        "pos": "n",
+        "level": "C1",
+        "suffix": "age"
+      }
+    ],
+    "hostile": [
+      {
+        "word": "hostile",
+        "pos": [
+          "adj"
+        ],
+        "level": "C1",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "hostility",
+        "pos": "n",
+        "level": "C1",
+        "suffix": "ity"
+      }
+    ],
+    "human": [
+      {
+        "word": "human",
+        "pos": [
+          "n",
+          "adj"
+        ],
+        "level": "A2",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "humanity",
+        "pos": "n",
+        "level": "C1",
+        "suffix": "ity"
+      }
+    ],
+    "ideology": [
+      {
+        "word": "ideology",
+        "pos": [
+          "n"
+        ],
+        "level": "C1",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "ideological",
+        "pos": "adj",
+        "level": "C1",
+        "suffix": "ical"
+      }
+    ],
+    "ignore": [
+      {
+        "word": "ignore",
+        "pos": [
+          "v"
+        ],
+        "level": "B1",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "ignorance",
+        "pos": "n",
+        "level": "C1",
+        "suffix": "ance"
+      }
+    ],
+    "imagine": [
+      {
+        "word": "imagine",
+        "pos": [
+          "v"
+        ],
+        "level": "A1",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "imaginary",
+        "pos": "adj",
+        "level": "B1",
+        "suffix": "ary"
+      }
+    ],
+    "import": [
+      {
+        "word": "import",
+        "pos": [
+          "n",
+          "v"
+        ],
+        "level": "B1",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "importance",
+        "pos": "n",
+        "level": "B1",
+        "suffix": "ance"
+      },
+      {
+        "word": "important",
+        "pos": "adj",
+        "level": "A1",
+        "suffix": "ant"
+      }
+    ],
+    "impress": [
+      {
+        "word": "impress",
+        "pos": [
+          "v"
+        ],
+        "level": "B2",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "impressive",
+        "pos": "adj",
+        "level": "B1",
+        "suffix": "ive"
+      }
+    ],
+    "indicate": [
+      {
+        "word": "indicate",
+        "pos": [
+          "v"
+        ],
+        "level": "B1",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "indicator",
+        "pos": "n",
+        "level": "C1",
+        "suffix": "or"
+      }
+    ],
+    "industry": [
+      {
+        "word": "industry",
+        "pos": [
+          "n"
+        ],
+        "level": "A2",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "industrial",
+        "pos": "adj",
+        "level": "B2",
+        "suffix": "ial"
+      }
+    ],
+    "inform": [
+      {
+        "word": "inform",
+        "pos": [
+          "v"
+        ],
+        "level": "B2",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "informal",
+        "pos": "adj",
+        "level": "A2",
+        "suffix": "al"
+      }
+    ],
+    "inspect": [
+      {
+        "word": "inspect",
+        "pos": [
+          "v"
+        ],
+        "level": "C1",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "inspector",
+        "pos": "n",
+        "level": "B2",
+        "suffix": "or"
+      }
+    ],
+    "institution": [
+      {
+        "word": "institution",
+        "pos": [
+          "n"
+        ],
+        "level": "B2",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "institutional",
+        "pos": "adj",
+        "level": "C1",
+        "suffix": "al"
+      }
+    ],
+    "instruct": [
+      {
+        "word": "instruct",
+        "pos": [
+          "v"
+        ],
+        "level": "C1",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "instructor",
+        "pos": "n",
+        "level": "A2",
+        "suffix": "or"
+      }
+    ],
+    "instrument": [
+      {
+        "word": "instrument",
+        "pos": [
+          "n"
+        ],
+        "level": "A2",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "instrumental",
+        "pos": "adj",
+        "level": "C1",
+        "suffix": "al"
+      }
+    ],
+    "intense": [
+      {
+        "word": "intense",
+        "pos": [
+          "adj"
+        ],
+        "level": "B2",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "intensify",
+        "pos": "v",
+        "level": "C1",
+        "suffix": "ify"
+      },
+      {
+        "word": "intensity",
+        "pos": "n",
+        "level": "C1",
+        "suffix": "ity"
+      },
+      {
+        "word": "intensive",
+        "pos": "adj",
+        "level": "C1",
+        "suffix": "ive"
+      }
+    ],
+    "interact": [
+      {
+        "word": "interact",
+        "pos": [
+          "v"
+        ],
+        "level": "B2",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "interactive",
+        "pos": "adj",
+        "level": "C1",
+        "suffix": "ive"
+      }
+    ],
+    "interfere": [
+      {
+        "word": "interfere",
+        "pos": [
+          "v"
+        ],
+        "level": "C1",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "interference",
+        "pos": "n",
+        "level": "C1",
+        "suffix": "ence"
+      }
+    ],
+    "investigate": [
+      {
+        "word": "investigate",
+        "pos": [
+          "v"
+        ],
+        "level": "B1",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "investigator",
+        "pos": "n",
+        "level": "C1",
+        "suffix": "or"
+      }
+    ],
+    "invest": [
+      {
+        "word": "invest",
+        "pos": [
+          "v"
+        ],
+        "level": "B1",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "investment",
+        "pos": "n",
+        "level": "B2",
+        "suffix": "ment"
+      },
+      {
+        "word": "investor",
+        "pos": "n",
+        "level": "B2",
+        "suffix": "or"
+      }
+    ],
+    "iron": [
+      {
+        "word": "iron",
+        "pos": [
+          "n",
+          "v"
+        ],
+        "level": "B1",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "ironic",
+        "pos": "adj",
+        "level": "C1",
+        "suffix": "ic"
+      }
+    ],
+    "journal": [
+      {
+        "word": "journal",
+        "pos": [
+          "n"
+        ],
+        "level": "B1",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "journalism",
+        "pos": "n",
+        "level": "B2",
+        "suffix": "ism"
+      },
+      {
+        "word": "journalist",
+        "pos": "n",
+        "level": "A2",
+        "suffix": "ist"
+      }
+    ],
+    "just": [
+      {
+        "word": "just",
+        "pos": [
+          "adj"
+        ],
+        "level": "C1",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "justify",
+        "pos": "v",
+        "level": "B2",
+        "suffix": "ify"
+      }
+    ],
+    "king": [
+      {
+        "word": "king",
+        "pos": [
+          "n"
+        ],
+        "level": "A2",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "kingdom",
+        "pos": "n",
+        "level": "C1",
+        "suffix": "dom"
+      }
+    ],
+    "leader": [
+      {
+        "word": "leader",
+        "pos": [
+          "n"
+        ],
+        "level": "A2",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "leadership",
+        "pos": "n",
+        "level": "B2",
+        "suffix": "ship"
+      }
+    ],
+    "leg": [
+      {
+        "word": "leg",
+        "pos": [
+          "n"
+        ],
+        "level": "A1",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "legal",
+        "pos": "adj",
+        "level": "B1",
+        "suffix": "al"
+      }
+    ],
+    "legend": [
+      {
+        "word": "legend",
+        "pos": [
+          "n"
+        ],
+        "level": "B2",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "legendary",
+        "pos": "adj",
+        "level": "C1",
+        "suffix": "ary"
+      }
+    ],
+    "length": [
+      {
+        "word": "length",
+        "pos": [
+          "n"
+        ],
+        "level": "B1",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "lengthen",
+        "pos": "v",
+        "level": "C1",
+        "suffix": "en"
+      }
+    ],
+    "like": [
+      {
+        "word": "like",
+        "pos": [
+          "v"
+        ],
+        "level": "A1",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "likewise",
+        "pos": "adv",
+        "level": "B2",
+        "suffix": "wise"
+      }
+    ],
+    "list": [
+      {
+        "word": "list",
+        "pos": [
+          "n",
+          "v"
+        ],
+        "level": "A1",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "listen",
+        "pos": "v",
+        "level": "A1",
+        "suffix": "en"
+      }
+    ],
+    "log": [
+      {
+        "word": "log",
+        "pos": [
+          "n",
+          "v"
+        ],
+        "level": "C1",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "logical",
+        "pos": "adj",
+        "level": "B2",
+        "suffix": "ical"
+      }
+    ],
+    "magic": [
+      {
+        "word": "magic",
+        "pos": [
+          "n",
+          "adj"
+        ],
+        "level": "B1",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "magical",
+        "pos": "adj",
+        "level": "C1",
+        "suffix": "al"
+      }
+    ],
+    "major": [
+      {
+        "word": "major",
+        "pos": [
+          "n"
+        ],
+        "level": "C1",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "majority",
+        "pos": "n",
+        "level": "B2",
+        "suffix": "ity"
+      }
+    ],
+    "mandate": [
+      {
+        "word": "mandate",
+        "pos": [
+          "n"
+        ],
+        "level": "C1",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "mandatory",
+        "pos": "adj",
+        "level": "C1",
+        "suffix": "ory"
+      }
+    ],
+    "margin": [
+      {
+        "word": "margin",
+        "pos": [
+          "n"
+        ],
+        "level": "B2",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "marginal",
+        "pos": "adj",
+        "level": "C1",
+        "suffix": "al"
+      }
+    ],
+    "mass": [
+      {
+        "word": "mass",
+        "pos": [
+          "n",
+          "adj"
+        ],
+        "level": "B2",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "massive",
+        "pos": "adj",
+        "level": "B2",
+        "suffix": "ive"
+      }
+    ],
+    "may": [
+      {
+        "word": "may",
+        "pos": [
+          "v"
+        ],
+        "level": "A2",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "mayor",
+        "pos": "n",
+        "level": "B2",
+        "suffix": "or"
+      }
+    ],
+    "mechanic": [
+      {
+        "word": "mechanic",
+        "pos": [
+          "n"
+        ],
+        "level": "B2",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "mechanical",
+        "pos": "adj",
+        "level": "B2",
+        "suffix": "al"
+      }
+    ],
+    "member": [
+      {
+        "word": "member",
+        "pos": [
+          "n"
+        ],
+        "level": "A1",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "membership",
+        "pos": "n",
+        "level": "B2",
+        "suffix": "ship"
+      }
+    ],
+    "mere": [
+      {
+        "word": "mere",
+        "pos": [
+          "adj"
+        ],
+        "level": "C1",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "mercy",
+        "pos": "n",
+        "level": "C1",
+        "suffix": "cy"
+      },
+      {
+        "word": "merely",
+        "pos": "adv",
+        "level": "C1",
+        "suffix": "ly"
+      }
+    ],
+    "mess": [
+      {
+        "word": "mess",
+        "pos": [
+          "n",
+          "v"
+        ],
+        "level": "B1",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "message",
+        "pos": "n",
+        "level": "A1",
+        "suffix": "age"
+      }
+    ],
+    "miner": [
+      {
+        "word": "miner",
+        "pos": [
+          "n"
+        ],
+        "level": "B2",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "mineral",
+        "pos": "n",
+        "level": "B2",
+        "suffix": "al"
+      }
+    ],
+    "minor": [
+      {
+        "word": "minor",
+        "pos": [
+          "adj"
+        ],
+        "level": "B2",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "minority",
+        "pos": "n",
+        "level": "B2",
+        "suffix": "ity"
+      }
+    ],
+    "mode": [
+      {
+        "word": "mode",
+        "pos": [
+          "n"
+        ],
+        "level": "B2",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "modify",
+        "pos": "v",
+        "level": "B2",
+        "suffix": "ify"
+      }
+    ],
+    "moral": [
+      {
+        "word": "moral",
+        "pos": [
+          "n",
+          "adj"
+        ],
+        "level": "B2",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "morality",
+        "pos": "n",
+        "level": "C1",
+        "suffix": "ity"
+      }
+    ],
+    "motive": [
+      {
+        "word": "motive",
+        "pos": [
+          "n"
+        ],
+        "level": "C1",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "motivate",
+        "pos": "v",
+        "level": "B2",
+        "suffix": "ate"
+      }
+    ],
+    "motor": [
+      {
+        "word": "motor",
+        "pos": [
+          "n",
+          "adj"
+        ],
+        "level": "B2",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "motorist",
+        "pos": "n",
+        "level": "C1",
+        "suffix": "ist"
+      }
+    ],
+    "music": [
+      {
+        "word": "music",
+        "pos": [
+          "n"
+        ],
+        "level": "A1",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "musical",
+        "pos": "adj",
+        "level": "A2",
+        "suffix": "al"
+      },
+      {
+        "word": "musician",
+        "pos": "n",
+        "level": "A2",
+        "suffix": "ian"
+      }
+    ],
+    "mystery": [
+      {
+        "word": "mystery",
+        "pos": [
+          "n"
+        ],
+        "level": "B1",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "mysterious",
+        "pos": "adj",
+        "level": "B2",
+        "suffix": "ious"
+      }
+    ],
+    "nation": [
+      {
+        "word": "nation",
+        "pos": [
+          "n"
+        ],
+        "level": "B1",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "national",
+        "pos": "adj",
+        "level": "A2",
+        "suffix": "al"
+      }
+    ],
+    "nature": [
+      {
+        "word": "nature",
+        "pos": [
+          "n"
+        ],
+        "level": "A2",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "natural",
+        "pos": "adj",
+        "level": "A1",
+        "suffix": "al"
+      }
+    ],
+    "navy": [
+      {
+        "word": "navy",
+        "pos": [
+          "n"
+        ],
+        "level": "B2",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "naval",
+        "pos": "adj",
+        "level": "C1",
+        "suffix": "al"
+      }
+    ],
+    "neighbour": [
+      {
+        "word": "neighbour",
+        "pos": [
+          "n"
+        ],
+        "level": "A1",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "neighbourhood",
+        "pos": "n",
+        "level": "B1",
+        "suffix": "hood"
+      }
+    ],
+    "nerve": [
+      {
+        "word": "nerve",
+        "pos": [
+          "n"
+        ],
+        "level": "B2",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "nervous",
+        "pos": "adj",
+        "level": "A2",
+        "suffix": "ous"
+      }
+    ],
+    "norm": [
+      {
+        "word": "norm",
+        "pos": [
+          "n"
+        ],
+        "level": "B2",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "normal",
+        "pos": "adj",
+        "level": "A2",
+        "suffix": "al"
+      }
+    ],
+    "not": [
+      {
+        "word": "not",
+        "pos": [
+          "v",
+          "adv"
+        ],
+        "level": "A1",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "notable",
+        "pos": "adj",
+        "level": "C1",
+        "suffix": "able"
+      },
+      {
+        "word": "notify",
+        "pos": "v",
+        "level": "C1",
+        "suffix": "ify"
+      }
+    ],
+    "novel": [
+      {
+        "word": "novel",
+        "pos": [
+          "adj"
+        ],
+        "level": "C1",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "novelist",
+        "pos": "n",
+        "level": "B2",
+        "suffix": "ist"
+      }
+    ],
+    "advise": [
+      {
+        "word": "advise",
+        "pos": [
+          "v"
+        ],
+        "level": "B1",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "advice",
+        "pos": "n",
+        "level": "A1",
+        "suffix": "irregular",
+        "manual": true
+      }
+    ],
+    "authority": [
+      {
+        "word": "authority",
+        "pos": [
+          "n"
+        ],
+        "level": "B1",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "authorize",
+        "pos": "v",
+        "level": "C1",
+        "suffix": "irregular",
+        "manual": true
+      }
+    ],
+    "believe": [
+      {
+        "word": "believe",
+        "pos": [
+          "v"
+        ],
+        "level": "A1",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "belief",
+        "pos": "n",
+        "level": "B1",
+        "suffix": "irregular",
+        "manual": true
+      }
+    ],
+    "choose": [
+      {
+        "word": "choose",
+        "pos": [
+          "v"
+        ],
+        "level": "A1",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "choice",
+        "pos": "n",
+        "level": "A2",
+        "suffix": "irregular",
+        "manual": true
+      }
+    ],
+    "describe": [
+      {
+        "word": "describe",
+        "pos": [
+          "v"
+        ],
+        "level": "A1",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "description",
+        "pos": "n",
+        "level": "A1",
+        "suffix": "irregular",
+        "manual": true
+      }
+    ],
+    "die": [
+      {
+        "word": "die",
+        "pos": [
+          "v"
+        ],
+        "level": "A1",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "death",
+        "pos": "n",
+        "level": "A2",
+        "suffix": "irregular",
+        "manual": true
+      },
+      {
+        "word": "dead",
+        "pos": "adj",
+        "level": "A2",
+        "suffix": "irregular",
+        "manual": true
+      },
+      {
+        "word": "deadly",
+        "pos": "adj",
+        "level": "B2",
+        "suffix": "irregular",
+        "manual": true
+      }
+    ],
+    "long": [
+      {
+        "word": "long",
+        "pos": [
+          "v",
+          "adj",
+          "adv"
+        ],
+        "level": "A1",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "length",
+        "pos": "n",
+        "level": "B1",
+        "suffix": "irregular",
+        "manual": true
+      },
+      {
+        "word": "lengthen",
+        "pos": "v",
+        "level": "C1",
+        "suffix": "irregular",
+        "manual": true
+      }
+    ],
+    "lose": [
+      {
+        "word": "lose",
+        "pos": [
+          "v"
+        ],
+        "level": "A1",
+        "suffix": null,
+        "is_root": true
+      },
+      {
+        "word": "loss",
+        "pos": "n",
+        "level": "B1",
+        "suffix": "irregular",
+        "manual": true
+      },
+      {
+        "word": "lost",
+        "pos": "adj",
+        "level": "A2",
+        "suffix": "irregular",
+        "manual": true
+      }
+    ]
+  }
+}
