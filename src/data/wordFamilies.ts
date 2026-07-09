@@ -1,5 +1,6 @@
 import oxfordData from './word_families_COMPLETE.json'
 import bncCocaData from './bnc_coca_families.json'
+import defaultOverridesData from './default_overrides.json'
 import type { CefrLevel, GameMode, PotentialCard, WordEntry } from '../types'
 import { CEFR_ORDER } from '../types'
 
@@ -38,13 +39,25 @@ export interface EditorOverrides {
 
 const EDITOR_KEY = 'word-family-game-editor'
 
+/**
+ * Baked-in default edits, shipped with the build.
+ * Applied on any device that has no local edits of its own (e.g. the hub,
+ * classroom machines) so everyone sees the curated word set without importing.
+ * A device's own localStorage edits take precedence once it has any.
+ */
+const DEFAULT_OVERRIDES = defaultOverridesData as EditorOverrides
+
+function cloneDefaultOverrides(): EditorOverrides {
+  return JSON.parse(JSON.stringify(DEFAULT_OVERRIDES))
+}
+
 export function getEditorOverrides(): EditorOverrides {
   try {
     const raw = localStorage.getItem(EDITOR_KEY)
-    if (!raw) return { hidden: [], added: [] }
+    if (!raw) return cloneDefaultOverrides()
     return JSON.parse(raw)
   } catch {
-    return { hidden: [], added: [] }
+    return cloneDefaultOverrides()
   }
 }
 
