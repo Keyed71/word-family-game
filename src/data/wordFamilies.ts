@@ -37,7 +37,8 @@ export interface EditorOverrides {
   curated?: string[]
 }
 
-const EDITOR_KEY = 'word-family-game-editor'
+// v2 (Nov 2026): curated suffix list rebuilt; older per-device edits are ignored so every device gets it
+const EDITOR_KEY = 'word-family-game-editor-v2'
 
 /**
  * Baked-in default edits, shipped with the build.
